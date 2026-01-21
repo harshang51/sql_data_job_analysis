@@ -1,3 +1,4 @@
+/* What are the most optimal skills to learn?*/
 with skill_demand as (
     SELECT
         skills_dim.skill_id,

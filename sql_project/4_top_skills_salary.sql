@@ -1,3 +1,5 @@
+/* Which skills are associated with higher salaries*/
+
 with top_skills_salary AS(
     SELECT
         ROUND(avg(salary_year_avg)::numeric,0) as salary,
@@ -18,6 +20,6 @@ FROM
     top_skills_salary
 ORDER BY
     salary DESC
-LIMIT 25
+LIMIT 5
 
 

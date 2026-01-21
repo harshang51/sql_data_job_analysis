@@ -1,0 +1,102 @@
+[
+  {
+    "skills": "svn",
+    "salary": "400000"
+  },
+  {
+    "skills": "solidity",
+    "salary": "179000"
+  },
+  {
+    "skills": "couchbase",
+    "salary": "160515"
+  },
+  {
+    "skills": "datarobot",
+    "salary": "155486"
+  },
+  {
+    "skills": "golang",
+    "salary": "155000"
+  },
+  {
+    "skills": "mxnet",
+    "salary": "149000"
+  },
+  {
+    "skills": "dplyr",
+    "salary": "147633"
+  },
+  {
+    "skills": "vmware",
+    "salary": "147500"
+  },
+  {
+    "skills": "terraform",
+    "salary": "146734"
+  },
+  {
+    "skills": "twilio",
+    "salary": "138500"
+  },
+  {
+    "skills": "gitlab",
+    "salary": "134126"
+  },
+  {
+    "skills": "kafka",
+    "salary": "129999"
+  },
+  {
+    "skills": "puppet",
+    "salary": "129820"
+  },
+  {
+    "skills": "keras",
+    "salary": "127013"
+  },
+  {
+    "skills": "pytorch",
+    "salary": "125226"
+  },
+  {
+    "skills": "perl",
+    "salary": "124686"
+  },
+  {
+    "skills": "ansible",
+    "salary": "124370"
+  },
+  {
+    "skills": "hugging face",
+    "salary": "123950"
+  },
+  {
+    "skills": "tensorflow",
+    "salary": "120647"
+  },
+  {
+    "skills": "cassandra",
+    "salary": "118407"
+  },
+  {
+    "skills": "notion",
+    "salary": "118092"
+  },
+  {
+    "skills": "atlassian",
+    "salary": "117966"
+  },
+  {
+    "skills": "bitbucket",
+    "salary": "116712"
+  },
+  {
+    "skills": "airflow",
+    "salary": "116387"
+  },
+  {
+    "skills": "scala",
+    "salary": "115480"
+  }
+]
